@@ -10,5 +10,19 @@
     "store_url": "https://apps.apple.com/us/app/hikma-ai-assist/id6826750669"
   },
   "title": "",
-  "message": ""
+  "message": "This update brings Clinical Approach cards, comparison tables in chat, and more reliable voice notes.",
+  "whats_new": [
+    {
+      "title": "Clinical Approach cards",
+      "description": "Key history, differentials and initial evaluation in one clear card"
+    },
+    {
+      "title": "More reliable voice notes",
+      "description": "Retrying a voice note no longer creates duplicate messages"
+    },
+    {
+      "title": "Tables in chat",
+      "description": "Comparisons are now shown as easy-to-read tables"
+    }
+  ]
 }
